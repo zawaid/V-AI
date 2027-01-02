@@ -13,3 +13,4 @@ jobs:
           python-version: "3.12"
       - run: pip install -r apps/api/requirements.txt
       - run: python -m compileall -q apps/api/app
+      - run: PYTHONPATH=apps/api python -m unittest discover -s apps/api/tests -v
